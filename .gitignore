@@ -18,6 +18,7 @@ released/
 .tools/
 .venv/
 .env
+server.env
 
 # R, Python and OS clutter
 .Rproj.user
@@ -28,7 +29,6 @@ __pycache__/
 *.pyc
 .DS_Store
 ._*
-CLAUDE.md
 
 # Never commit binary or individual-level data files, anywhere in the repo
 *.sas7bdat
