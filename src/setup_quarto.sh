@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # Install the Quarto CLI into ~/.local/share/quarto and link ~/.local/bin/quarto.
-# Kept outside ~/research so OneDrive never touches binary toolchains or symlinks.
+# Kept outside cloud-synced project folders so sync clients never touch binary toolchains or symlinks.
 
 set -euo pipefail
 
