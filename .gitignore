@@ -14,11 +14,18 @@ log/
 output/
 released/
 
+# Agent instructions (local / OneDrive only)
+AGENT.md
+AGENTS.md
+CLAUDE.md
+
 # Local toolchains and environments
 .tools/
 .venv/
 .env
+.env.*
 server.env
+*.local.env
 
 # R, Python and OS clutter
 .Rproj.user
